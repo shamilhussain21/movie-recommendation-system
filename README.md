@@ -6,14 +6,12 @@ This project recommends movies similar to a given movie by analyzing features su
 ---
 
 ## 📂 Project Structure
-movie-recommendation-system/
-│
-├── dataset/
-│ ├── movies.csv
-│ ├── credits.csv
-│
-├── Recommendation_System.ipynb # Jupyter Notebook with full code
-├── README.md # Project documentation
+
+- `Recommendation_System.ipynb` — Jupyter Notebook with complete movie recommendation system code  
+- `dataset/`
+  - `movies.csv` — Movies dataset containing details such as id, title, genres, overview, keywords, etc.  
+  - `credits.csv` — Cast and crew information for each movie  
+- `README.md` — Project documentation
 
 ---
 
